@@ -1,0 +1,562 @@
+[
+  {
+    "title": "product one",
+    "price": 900,
+    "discount": 10,
+    "defaultImg": "imgs/product one.jpg",
+    "category": "Keyboard",
+    "description": "description product one ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 14,
+    "id": 1,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product two.jpg",
+        "inStock": 1
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product three.jpg",
+        "inStock": 1
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product four.jpg",
+        "inStock": 3
+      }
+    }
+  },
+  {
+    "title": "product two",
+    "price": 1200,
+    "discount": 15,
+    "defaultImg": "imgs/product two.jpg",
+    "category": "Mouse",
+    "description": "description product two ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 12,
+    "id": 2,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product three.jpg",
+        "inStock": 0
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product four.jpg",
+        "inStock": 8
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product five.png",
+        "inStock": 2
+      }
+    }
+  },
+  {
+    "title": "product three",
+    "price": 750,
+    "discount": 5,
+    "defaultImg": "imgs/product three.jpg",
+    "category": "Headphone",
+    "description": "description product three ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 18,
+    "id": 3,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product four.jpg",
+        "inStock": 4
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product five.png",
+        "inStock": 8
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product six.png",
+        "inStock": 0
+      }
+    }
+  },
+  {
+    "title": "product four",
+    "price": 1500,
+    "discount": 20,
+    "defaultImg": "imgs/product four.jpg",
+    "category": "Keyboard",
+    "description": "description product four ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 10,
+    "id": 4,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product five.png",
+        "inStock": 6
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product six.png",
+        "inStock": 2
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product seven.png",
+        "inStock": 5
+      }
+    }
+  },
+  {
+    "title": "product five",
+    "price": 1800,
+    "discount": 25,
+    "defaultImg": "imgs/product five.png",
+    "category": "Mouse",
+    "description": "description product five ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 20,
+    "id": 5,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product six.png",
+        "inStock": 3
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product seven.png",
+        "inStock": 0
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product eight.png",
+        "inStock": 7
+      }
+    }
+  },
+  {
+    "title": "product six",
+    "price": 2200,
+    "discount": 10,
+    "defaultImg": "imgs/product six.png",
+    "category": "Headphone",
+    "description": "description product six ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 15,
+    "id": 6,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product seven.png",
+        "inStock": 9
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product eight.png",
+        "inStock": 1
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product nine.png",
+        "inStock": 4
+      }
+    }
+  },
+  {
+    "title": "product seven",
+    "price": 950,
+    "discount": 8,
+    "defaultImg": "imgs/product seven.png",
+    "category": "Keyboard",
+    "description": "description product seven ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 16,
+    "id": 7,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product eight.png",
+        "inStock": 0
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product nine.png",
+        "inStock": 5
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product ten.jpg",
+        "inStock": 2
+      }
+    }
+  },
+  {
+    "title": "product eight",
+    "price": 1350,
+    "discount": 12,
+    "defaultImg": "imgs/product eight.png",
+    "category": "Mouse",
+    "description": "description product eight ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 11,
+    "id": 8,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product nine.png",
+        "inStock": 2
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product ten.jpg",
+        "inStock": 6
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product one.jpg",
+        "inStock": 0
+      }
+    }
+  },
+  {
+    "title": "product nine",
+    "price": 2500,
+    "discount": 30,
+    "defaultImg": "imgs/product nine.png",
+    "category": "Headphone",
+    "description": "description product nine ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 22,
+    "id": 9,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product ten.jpg",
+        "inStock": 8
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product one.jpg",
+        "inStock": 3
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product two.jpg",
+        "inStock": 1
+      }
+    }
+  },
+  {
+    "title": "product ten",
+    "price": 3000,
+    "discount": 18,
+    "defaultImg": "imgs/product ten.jpg",
+    "category": "Keyboard",
+    "description": "description product ten ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 25,
+    "id": 10,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product one.jpg",
+        "inStock": 5
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product two.jpg",
+        "inStock": 0
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product three.jpg",
+        "inStock": 9
+      }
+    }
+  },
+  {
+    "title": "product one",
+    "price": 900,
+    "discount": 10,
+    "defaultImg": "imgs/product one.jpg",
+    "category": "Keyboard",
+    "description": "description product one ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 14,
+    "id": 11,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product two.jpg",
+        "inStock": 1
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product three.jpg",
+        "inStock": 1
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product four.jpg",
+        "inStock": 3
+      }
+    }
+  },
+  {
+    "title": "product two",
+    "price": 1200,
+    "discount": 15,
+    "defaultImg": "imgs/product two.jpg",
+    "category": "Mouse",
+    "description": "description product two ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 12,
+    "id": 12,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product three.jpg",
+        "inStock": 0
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product four.jpg",
+        "inStock": 8
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product five.png",
+        "inStock": 2
+      }
+    }
+  },
+  {
+    "title": "product three",
+    "price": 750,
+    "discount": 5,
+    "defaultImg": "imgs/product three.jpg",
+    "category": "Headphone",
+    "description": "description product three ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 18,
+    "id": 13,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product four.jpg",
+        "inStock": 4
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product five.png",
+        "inStock": 8
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product six.png",
+        "inStock": 0
+      }
+    }
+  },
+  {
+    "title": "product four",
+    "price": 1500,
+    "discount": 20,
+    "defaultImg": "imgs/product four.jpg",
+    "category": "Keyboard",
+    "description": "description product four ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 10,
+    "id": 14,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product five.png",
+        "inStock": 6
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product six.png",
+        "inStock": 2
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product seven.png",
+        "inStock": 5
+      }
+    }
+  },
+  {
+    "title": "product five",
+    "price": 1800,
+    "discount": 25,
+    "defaultImg": "imgs/product five.png",
+    "category": "Mouse",
+    "description": "description product five ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 20,
+    "id": 15,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product six.png",
+        "inStock": 3
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product seven.png",
+        "inStock": 0
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product eight.png",
+        "inStock": 7
+      }
+    }
+  },
+  {
+    "title": "product six",
+    "price": 2200,
+    "discount": 10,
+    "defaultImg": "imgs/product six.png",
+    "category": "Headphone",
+    "description": "description product six ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 15,
+    "id": 16,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product seven.png",
+        "inStock": 9
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product eight.png",
+        "inStock": 1
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product nine.png",
+        "inStock": 4
+      }
+    }
+  },
+  {
+    "title": "product seven",
+    "price": 950,
+    "discount": 8,
+    "defaultImg": "imgs/product seven.png",
+    "category": "Keyboard",
+    "description": "description product seven ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 16,
+    "id": 17,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product eight.png",
+        "inStock": 0
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product nine.png",
+        "inStock": 5
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product ten.jpg",
+        "inStock": 2
+      }
+    }
+  },
+  {
+    "title": "product eight",
+    "price": 1350,
+    "discount": 12,
+    "defaultImg": "imgs/product eight.png",
+    "category": "Mouse",
+    "description": "description product eight ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 11,
+    "id": 18,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product nine.png",
+        "inStock": 2
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product ten.jpg",
+        "inStock": 6
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product one.jpg",
+        "inStock": 0
+      }
+    }
+  },
+  {
+    "title": "product nine",
+    "price": 2500,
+    "discount": 30,
+    "defaultImg": "imgs/product nine.png",
+    "category": "Headphone",
+    "description": "description product nine ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 22,
+    "id": 19,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product ten.jpg",
+        "inStock": 8
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product one.jpg",
+        "inStock": 3
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product two.jpg",
+        "inStock": 1
+      }
+    }
+  },
+  {
+    "title": "product ten",
+    "price": 3000,
+    "discount": 18,
+    "defaultImg": "imgs/product ten.jpg",
+    "category": "Keyboard",
+    "description": "description product ten ecjlcweijcweidjklwdcsdlksdcknsdkn",
+    "company": "Egypt For Products",
+    "reverse": 25,
+    "id": 20,
+    "variants": {
+      "white": {
+        "color": "white",
+        "img": "imgs/product one.jpg",
+        "inStock": 5
+      },
+      "black": {
+        "color": "black",
+        "img": "imgs/product two.jpg",
+        "inStock": 0
+      },
+      "red": {
+        "color": "red",
+        "img": "imgs/product three.jpg",
+        "inStock": 9
+      }
+    }
+  }
+]
